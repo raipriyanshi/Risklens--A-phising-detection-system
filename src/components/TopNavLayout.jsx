@@ -37,12 +37,14 @@ export default function TopNavLayout() {
   return (
     <div className="app-shell">
       <header className="topbar">
+        <div className="topbar-upper">
+          <NavLink to="/dashboard" className="brand-link">
+            <BrandLogo showSubtitle />
+          </NavLink>
+        </div>
+
         <nav className="topbar-tabs-wrap" aria-label="Primary navigation">
           <div className="topbar-tabs">
-            <NavLink to="/dashboard" className="brand-link topbar-brand">
-              <BrandLogo size={28} />
-            </NavLink>
-
             {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
               <NavLink
                 key={to}

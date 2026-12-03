@@ -137,11 +137,10 @@ textarea {
   max-width: 1320px;
   margin: 0 auto;
   padding: 0 20px;
-  height: 58px;
+  height: 52px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
 }
 
 .brand-link {
@@ -216,14 +215,8 @@ textarea {
 }
 
 .topbar-tabs-wrap {
+  border-top: 1px solid var(--border);
   background: var(--bg-surface);
-}
-
-.topbar-brand {
-  padding-right: 12px;
-  margin-right: 4px;
-  border-right: 1px solid var(--border);
-  flex-shrink: 0;
 }
 
 .topbar-tabs {
