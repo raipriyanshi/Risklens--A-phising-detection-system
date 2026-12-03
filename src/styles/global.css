@@ -216,8 +216,14 @@ textarea {
 }
 
 .topbar-tabs-wrap {
-  border-top: 1px solid var(--border);
   background: var(--bg-surface);
+}
+
+.topbar-brand {
+  padding-right: 12px;
+  margin-right: 4px;
+  border-right: 1px solid var(--border);
+  flex-shrink: 0;
 }
 
 .topbar-tabs {
@@ -919,33 +925,12 @@ textarea {
 }
 
 @media (max-width: 768px) {
-  .topbar-tabs-wrap {
-    display: none;
-  }
-  .mobile-menu-btn {
-    display: inline-flex;
-  }
-  .mobile-drawer {
-    display: block;
-    border-top: 1px solid var(--border);
-    background: var(--bg-surface);
-    padding: 10px 16px 16px;
-  }
-  .mobile-drawer .top-tab {
-    width: 100%;
-    border-bottom: none;
-    border-radius: var(--radius-sm);
-    padding: 10px 12px;
-  }
-  .mobile-drawer .top-tab.active {
-    background: var(--navy-soft);
+  .topbar-tabs {
+    padding: 0 12px;
   }
   .grid-4,
   .grid-3,
   .grid-2 {
     grid-template-columns: 1fr;
-  }
-  .mode-pill {
-    display: none;
   }
 }
